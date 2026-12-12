@@ -1,0 +1,7 @@
+{
+  "elapsed_seconds": 40.20780611038208,
+  "python": "3.11.14",
+  "sqlite": "3.53.4",
+  "duckdb": "2.0.1",
+  "completed_records": 660
+}

@@ -1,0 +1,111 @@
+{
+  "total_source_pairs": 650,
+  "prepared_pairs": 276,
+  "unsupported_pairs": 374,
+  "witness_counts": {
+    "generic": 40,
+    "predicate": 55,
+    "boundary": 60
+  },
+  "primary_boundary_minus_predicate_fraction": 0.018115942028985508,
+  "exploratory_row_bootstrap_95": [
+    -0.010869565217391304,
+    0.050724637681159424
+  ],
+  "fixes": 12,
+  "losses": 7,
+  "instance_outcomes": {
+    "generic": {
+      "same_on_instance": 4628,
+      "execution_error": 1130,
+      "witness": 40
+    },
+    "predicate": {
+      "same_on_instance": 4325,
+      "execution_error": 1130,
+      "witness": 55,
+      "engine_disagreement": 7
+    },
+    "boundary": {
+      "same_on_instance": 4126,
+      "witness": 60,
+      "execution_error": 1128,
+      "engine_disagreement": 34
+    }
+  },
+  "control_witnesses": {
+    "control:identity": {
+      "generic": "unresolved",
+      "predicate": "unresolved",
+      "boundary": "unresolved"
+    },
+    "control:predicate_identity": {
+      "generic": "unresolved",
+      "predicate": "unresolved",
+      "boundary": "unresolved"
+    },
+    "control:alias": {
+      "generic": "unresolved",
+      "predicate": "unresolved",
+      "boundary": "unresolved"
+    },
+    "control:double_not": {
+      "generic": "unresolved",
+      "predicate": "unresolved",
+      "boundary": "unresolved"
+    },
+    "control:projection_change": {
+      "generic": "witness",
+      "predicate": "witness",
+      "boundary": "witness"
+    },
+    "control:null_change": {
+      "generic": "witness",
+      "predicate": "witness",
+      "boundary": "witness"
+    },
+    "control:boundary_change": {
+      "generic": "witness",
+      "predicate": "witness",
+      "boundary": "witness"
+    },
+    "control:duplicate_change": {
+      "generic": "witness",
+      "predicate": "unresolved",
+      "boundary": "witness"
+    },
+    "control:join_duplicate": {
+      "generic": "unresolved",
+      "predicate": "unresolved",
+      "boundary": "unresolved"
+    },
+    "control:arity": {
+      "generic": "witness",
+      "predicate": "witness",
+      "boundary": "witness"
+    }
+  },
+  "workloads": {
+    "join": {
+      "generic": 2,
+      "predicate": 2,
+      "boundary": 10
+    },
+    "sdss": {
+      "generic": 4,
+      "predicate": 10,
+      "boundary": 11
+    },
+    "sqlshare": {
+      "generic": 34,
+      "predicate": 43,
+      "boundary": 39
+    }
+  },
+  "limits": [
+    "Authored translated superset schemas, not the missing original schemas.",
+    "Finite search cannot establish equivalence.",
+    "Paired row bootstrap is exploratory because related query templates are dependent.",
+    "Published source labels are not ground truth for these contracts."
+  ]
+}
