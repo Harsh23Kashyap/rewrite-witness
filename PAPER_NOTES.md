@@ -1,5 +1,7 @@
 # Rachel Pottinger — SQL-understanding study intake
 
+Historical intake notes, written before the experiment. For the completed extension see PROTOCOL.md, results/summary.json and README.md.
+
 Selected paper: Ananya Rahaman, Anny Zheng, Mostafa Milani, Fei Chiang and Rachel Pottinger, *Evaluating SQL Understanding in Large Language Models*, EDBT2025, pp909–921, DOI10.48786/edbt.2025.74.
 
 Publisher PDF: https://openproceedings.org/2025/conf/edbt/paper-211.pdf
@@ -30,6 +32,6 @@ No own witness search, LLM evaluation, benchmark-label correction, protocol free
 
 The paper is CC BY-NC-ND4.0 and remains a private reference with public links. No explicit source/data license was found in the repository inventory. Do not vendor the complete dataset, notebooks, parser or long source queries into a new public repository without an applicable right. A private analysis can acquire the pinned files and publish own aggregate findings, hashes, source row identifiers and separately authored examples, while preserving attribution and uncertainty. Public availability alone is not a redistribution license.
 
-Official UBC faculty profile and personal site confirm current professor status and the research fit (data exploration, aggregation feedback and query assistance). No outreach has been performed, and the connected Gmail account must not be used. The original294 contacted-professor exclusion remains authoritative.
+Official UBC faculty profile and personal site confirm current professor status and the research fit (data exploration, aggregation feedback and query assistance). No outreach is part of this project.
 
 Source interaction caveat: the inspected cell headed llama3 calls meta/llama-2-70b-chat. The notebook demonstrates syntax/missing-token tasks and does not establish the exact execution provenance of all paper equivalence predictions. Do not relabel historical model results or infer which model actually produced a published row from that example cell alone.
