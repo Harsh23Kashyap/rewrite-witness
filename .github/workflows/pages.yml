@@ -30,7 +30,7 @@ jobs:
           python -m study.acquire
           python check_release.py
           temp_check=$(mktemp -d)
-          cp -R study inputs results sources "$temp_check/"
+          cp -R study inputs results sources PROTOCOL.md requirements.txt "$temp_check/"
           (cd "$temp_check" && python -m study.check_saved)
           node --check website/app.mjs
           node study/check_site.mjs
