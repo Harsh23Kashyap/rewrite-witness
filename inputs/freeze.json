@@ -1,0 +1,10 @@
+{
+  "PROTOCOL.md": "c852523de86cbd155559c19680f320ad5b763ddebb68467b7680fcaa99e01e38",
+  "requirements.txt": "bddbffc07a510795bc8530575332d99f0d11a43552b7929d8c259598ef98f9eb",
+  "study/contracts.py": "342e7851f3b3b89dea1a53b00351ccbeb758e1b8ce1a1c82ef6930a12b5651dd",
+  "study/controls.py": "225d1fffa98408a034a3647ebb9e4f33b7dcd768249782433d824eb2461a572d",
+  "study/witness.py": "d379f84604648aae82e086f39ea6dd089e64399547649ee3a0e7f3e2dc2c040d",
+  "study/run.py": "64c6b1b34b903061c324ec3c0fb2150cada15789986b429567e98058298c2f9e",
+  "study/__init__.py": "c2d0bb6259ae995ccda35d50e741ad06fc05238a9944eb1dc1a06da47eea9e79",
+  "inputs/cohort-manifest.json": "f0d9d393a3163280af8f29853b0bdeb3809561763b7e744bb48a4c3226fd0ece"
+}
